@@ -1,0 +1,16 @@
+{
+  "model_name": "bilstm",
+  "input_size": 150,
+  "hidden_size": 64,
+  "num_layers": 2,
+  "dropout": 0.3,
+  "num_classes": 2,
+  "batch_size": 32,
+  "max_epochs": 80,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "early_stopping_patience": 10,
+  "gradient_clip_norm": 5.0,
+  "random_seed": 42,
+  "num_workers": 0
+}

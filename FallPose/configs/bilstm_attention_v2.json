@@ -1,0 +1,23 @@
+{
+  "model_name": "attention_v2",
+  "input_size": 150,
+  "hidden_size": 64,
+  "attention_size": 64,
+  "attention_heads": 4,
+  "attention_dropout": 0.0,
+  "use_final_state": true,
+  "use_layer_norm": true,
+  "num_layers": 2,
+  "dropout": 0.3,
+  "num_classes": 2,
+  "batch_size": 32,
+  "max_epochs": 80,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "early_stopping_patience": 10,
+  "gradient_clip_norm": 5.0,
+  "loss_type": "weighted_ce",
+  "selection_metric": "f1",
+  "random_seed": 42,
+  "num_workers": 0
+}

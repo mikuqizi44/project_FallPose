@@ -1,0 +1,9 @@
+{
+  "window_size": 32,
+  "window_stride": 8,
+  "target_fps": 15.0,
+  "max_interpolation_gap": 3,
+  "min_window_pose_ratio": 0.5,
+  "positive_event_ratio": 0.25,
+  "visibility_threshold": 0.5
+}

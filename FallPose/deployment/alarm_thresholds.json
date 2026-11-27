@@ -1,0 +1,32 @@
+{
+  "source_split": "validation",
+  "test_set_used": false,
+  "model_run": "main_attention",
+  "window_size": 32,
+  "window_stride": 8,
+  "input_fps": 15.0,
+  "probability_threshold": 0.45,
+  "consecutive_windows": 2,
+  "torso_inclination_threshold": 0.176213,
+  "hip_y_threshold": 0.521569,
+  "recovery_threshold": 0.27,
+  "recovery_windows": 2,
+  "validation_metrics": {
+    "accuracy": 0.9207547169811321,
+    "precision": 0.9743589743589743,
+    "recall": 0.7450980392156863,
+    "f1": 0.8444444444444443,
+    "confusion_matrix": [
+      [
+        374,
+        3
+      ],
+      [
+        39,
+        114
+      ]
+    ],
+    "support_normal": 377,
+    "support_fall": 153
+  }
+}
