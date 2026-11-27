@@ -1,8 +1,0 @@
-{
-  "target_fps": 15.0,
-  "model_complexity": 1,
-  "min_detection_confidence": 0.5,
-  "min_tracking_confidence": 0.5,
-  "landmark_count": 33,
-  "landmark_values": ["x", "y", "z", "visibility"]
-}
